@@ -1,0 +1,3 @@
+udsoncan>=1.17.0
+python-can>=4.0.0
+isotp>=1.14
